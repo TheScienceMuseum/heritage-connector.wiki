@@ -1,1 +1,1 @@
-Welcome to the heritage-connector wiki!
+Welcome to the Heritage Connector wiki!
